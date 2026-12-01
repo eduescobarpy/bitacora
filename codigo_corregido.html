@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte Técnico Central — Reto de Debugging</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #222222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #0a2e5c;
+            text-align: center;
+            color: #ffffff;
+            padding: 2rem 1rem;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background-color: #ffffff;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .contenedor-tarjetas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 1rem;
+        }
+
+        .tarjeta {
+            width: 900px;
+            background-color: #eef2f7;
+            padding: 1rem;
+            border-radius: 6px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 1rem;
+        }
+
+        input, textarea, button {
+            padding: 0.7rem;
+            font-size: 1rem;
+        }
+
+        button {
+            background-color: #0a2e5c;
+            color: #ffffff;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #0a2e5c;
+            color: #ffffff;
+            text-align: center;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Soporte Técnico Central</h1>
+        <p>Mantenimiento de PC, Redes y Sistemas en San Lorenzo</p>
+    </header>
+
+    <main>
+        <section id="servicios">
+            <h2>Nuestros Servicios</h2>
+            <div class="contenedor-tarjetas">
+                <article class="tarjeta">
+                    <h3>Mantenimiento Preventivo</h3>
+                    <p>Limpieza física, cambio de pasta térmica y optimización del sistema operativo.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Instalación de Redes</h3>
+                    <p>Cableado estructurado, configuración de routers y seguridad Wi-Fi para pymes.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Solicitar Presupuesto</h2>
+            <form action="#" method="post">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+
+                <label for="mensaje">Consulta:</label>
+                <textarea id="mensaje" name="mensaje" rows="3" required></textarea>
+
+                <button type="submit">Enviar Consulta</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Soporte Técnico Central — Práctica de Debugging</p>
+    </footer>
+
+</body>
+</html>
